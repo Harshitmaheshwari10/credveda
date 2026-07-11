@@ -159,5 +159,3 @@ Flask Web App + AI Chatbot Interface
 - Email: harshitmaheshwari321@gmail.com
 
 ---
-
-<p align="center">Built with curiosity and a lot of debugging 🛠️</p>
